@@ -1,0 +1,19 @@
+.text-primary {
+  color: #ff5252;
+}
+
+.btn-org {
+  background: #ff5252 !important;
+  color: #fff !important;
+  padding: 10px 0 !important;
+  text-transform: uppercase !important;
+  font-weight: 600 !important;
+}
+
+.btn-org:hover {
+  background: #e84343 !important;
+}
+
+.btn-lg {
+  padding: 10px 0 !important;
+}

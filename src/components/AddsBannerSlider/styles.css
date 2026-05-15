@@ -1,0 +1,79 @@
+.adds-wrapper {
+  width: 100%;
+  padding: 20px 0;
+}
+
+/* Card */
+.overlay-card {
+  height: 170px;
+  border-radius: 14px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  overflow: hidden;
+  margin-top: 20px;
+}
+
+/* Overlay layout */
+.adds-overlay {
+  position: absolute;
+  inset: 0;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+}
+
+/* Text container (VERY IMPORTANT – prevents overlap) */
+.adds-content {
+  max-width: 55%;
+  z-index: 2;
+}
+
+/* LEFT text */
+.overlay-left .adds-overlay {
+  justify-content: flex-start;
+  text-align: left;
+  background: linear-gradient(
+    to right,
+    rgba(241, 134, 134, 0.6),
+    rgba(244, 195, 195, 0.15)
+  );
+}
+
+/* RIGHT text */
+.overlay-right .adds-overlay {
+  justify-content: flex-end;
+  text-align: right;
+  background: linear-gradient(
+    to left,
+    rgba(241, 134, 134, 0.6),
+    rgba(244, 195, 195, 0.15)
+  );
+}
+
+/* Text styles */
+.adds-overlay h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #121111;
+  margin-bottom: 6px;
+}
+
+.adds-price {
+  font-size: 18px;
+  font-weight: 700;
+  color: #ff5252;
+  margin-bottom: 10px;
+}
+
+/* SHOP NOW */
+.adds-cta {
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  color: #0d30e0;
+}
+
+.adds-cta:hover {
+  color: #836ae9;
+}

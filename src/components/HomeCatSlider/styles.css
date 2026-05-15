@@ -1,0 +1,61 @@
+/* Wrapper */
+.home-cat-slider {
+  width: 100%;
+  padding: 15px 0;
+  
+}
+
+.catSwiper{
+ padding-left: 45px;
+  padding-right: 45px;
+}
+
+/* Card */
+.cat-card {
+  width: 140px;
+  height: 170px;
+  background: #ffffff;
+  border-radius: 12px;
+  
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  margin: 0 auto; 
+}
+
+.cat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* Image */
+.cat-img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+/* Title */
+.cat-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
+
+/* Pagination dots */
+.catSwiper .swiper-pagination {
+  bottom: 0 !important;
+}
+
+.catSwiper .swiper-pagination-bullet {
+  background: #c4c4c4;
+  opacity: 1;
+}
+
+.catSwiper .swiper-pagination-bullet-active {
+  background: #ff4d4f;
+}

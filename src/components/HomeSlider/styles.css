@@ -1,0 +1,34 @@
+:root {
+  --swiper-navigation-size: 14px; /* 👈 arrow size */
+}
+
+.mySwiper {
+  --swiper-navigation-size: 14px;
+}
+
+
+
+/* Arrow container */
+.swiper-button-prev,
+.swiper-button-next {
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(137, 137, 137, 0.4);
+font-size: 20px !important; 
+  border-radius: 100%;
+  color: black;
+}
+
+/* Arrow icon size */
+.swiper-button-prev:after,.swiper-button-next:after {
+  font-size: 20px !important;   /* 👈 THIS controls arrow size */
+}
+
+
+.mySwiper .swiper-pagination-bullet-active {
+  background: #ff4d4f;
+  margin-bottom: 20px;
+}
